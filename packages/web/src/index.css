@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --strata-bg: #0b0e12;
+  --strata-surface: rgba(18, 22, 29, 0.84);
+  --strata-border: #262e3a;
+  --strata-ink: #ece7dd;
+  --strata-muted: #8b95a5;
+  --strata-accent: #d97736;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--strata-bg);
+  color: var(--strata-ink);
+  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.instrument-panel {
+  background: var(--strata-surface);
+  border: 1px solid var(--strata-border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+input[type="range"].strata-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: #232b36;
+  outline: none;
+}
+
+input[type="range"].strata-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--strata-accent);
+  border: 1.5px solid #ece7dd;
+  cursor: pointer;
+}
+
+input[type="range"].strata-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--strata-accent);
+  border: 1.5px solid #ece7dd;
+  cursor: pointer;
+}
+
+/* Custom subtle scrollbars for core drawer */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a3340;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d4859;
+}

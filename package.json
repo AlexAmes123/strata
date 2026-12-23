@@ -1,0 +1,19 @@
+{
+  "name": "strata",
+  "private": true,
+  "version": "0.1.0",
+  "description": "3D geological core-sampler for Git repositories",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=@strata/core && npm run build --workspace=@strata/cli && npm run build --workspace=@strata/web",
+    "test": "npm run test --workspace=@strata/core && npm run test --workspace=@strata/cli",
+    "dev": "npm run dev --workspace=@strata/web",
+    "preview": "npm run preview --workspace=@strata/web"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}
