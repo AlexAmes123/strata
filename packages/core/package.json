@@ -1,6 +1,14 @@
 {
   "name": "@strata/core",
   "version": "0.1.0",
+  "description": "Core data schema, squarified treemap layout, and geological metrics engine for Strata",
+  "license": "MIT",
+  "author": "Alex Ames",
+  "homepage": "https://alexames123.github.io/strata/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlexAmes123/strata.git"
+  },
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

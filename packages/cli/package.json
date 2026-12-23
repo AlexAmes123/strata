@@ -1,6 +1,14 @@
 {
   "name": "@strata/cli",
   "version": "0.1.0",
+  "description": "Zero-native-dependency CLI that parses local Git repositories for Strata",
+  "license": "MIT",
+  "author": "Alex Ames",
+  "homepage": "https://alexames123.github.io/strata/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlexAmes123/strata.git"
+  },
   "type": "module",
   "bin": {
     "strata": "./dist/bin.js"

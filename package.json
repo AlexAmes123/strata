@@ -2,7 +2,23 @@
   "name": "strata",
   "private": true,
   "version": "0.1.0",
-  "description": "3D geological core-sampler for Git repositories",
+  "description": "3D geological core-sampler for Git repositories — visualize commit strata, churn magma, tectonic refactor faults, and bus-factor monoliths",
+  "license": "MIT",
+  "author": "Alex Ames",
+  "homepage": "https://alexames123.github.io/strata/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlexAmes123/strata.git"
+  },
+  "keywords": [
+    "git",
+    "visualization",
+    "threejs",
+    "webgl",
+    "react-three-fiber",
+    "code-analysis",
+    "developer-tools"
+  ],
   "workspaces": [
     "packages/*"
   ],
