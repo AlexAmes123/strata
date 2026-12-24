@@ -74,10 +74,20 @@ export function startStrataServer(
       return;
     }
 
+    const resolvedDist = path.resolve(webDist);
     const safeRel = path.normalize(urlPath).replace(/^(\.\.(\/|\\|$))+/, '');
-    let filePath = path.join(webDist, safeRel === '/' ? 'index.html' : safeRel);
-    if (!fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
-      filePath = path.join(webDist, 'index.html');
+    let filePath = path.resolve(resolvedDist, safeRel === '/' ? 'index.html' : safeRel.replace(/^[/\\]+/, ''));
+    const withinDist = filePath === resolvedDist || filePath.startsWith(resolvedDist + path.sep);
+    let isValidFile = false;
+    if (withinDist && fs.existsSync(filePath)) {
+      try {
+        isValidFile = !fs.statSync(filePath).isDirectory();
+      } catch {
+        isValidFile = false;
+      }
+    }
+    if (!isValidFile) {
+      filePath = path.join(resolvedDist, 'index.html');
     }
 
     const ext = path.extname(filePath).toLowerCase();
